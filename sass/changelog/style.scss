@@ -1,0 +1,19 @@
+.changelog-list {
+  // Make the "lists" unreconizable
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+
+  time {
+    font-weight: bold;
+    color: var(--accent-color);
+  }
+  
+  li {
+    // Cards
+    box-shadow: var(--edge-highlight), var(--shadow);
+    border-radius: var(--rounded-corner);
+    background-color: var(--bg-muted-1);
+    padding: 1rem;
+  }
+}

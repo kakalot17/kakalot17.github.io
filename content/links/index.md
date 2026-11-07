@@ -36,7 +36,7 @@ Some link to something, some don't.
 Yes, i drew it (of course)
 
 
-[![kakalot](/mybadge.png)](https://kakalot17.github.io)
+[![kakalot](/mybadge.png#pixels#has-alpha)](https://kakalot17.github.io)
 
 ## How to put it
 ### In HTML

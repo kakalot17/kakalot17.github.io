@@ -37,13 +37,18 @@ links = [
     { name = "Shortblog", url = "shortblog/", icon = "dot" },
     { name = "Todo", url = "todo/", icon = "list-checks" }
   ]},
-  { name = "Badges", url = "links/", icon = "seal-check" },
-  { name = "Chat", url = "chat/", icon = "chat" }
+  { name = "About site", category = [
+    { name = "Changelogs", url = "changelog", icon = "scroll" }
+  ]},
+  { name = "Miscellaneous", category = [
+    { name = "Badges", url = "links/", icon = "seal-check" },
+    { name = "Chat", url = "chat/", icon = "chat" }
+  ]}
 ]
 
 [extra.footer]
 note = """Thanks for visiting !!! <br/>
-![mybadge](/mybadge.png#pixels)"""
+![mybadge](/mybadge.png#pixels#has-alpha)"""
 show_powered_by = true
 show_source = true
 
