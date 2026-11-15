@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>{{ section.title }}</h1>
+{{ section.description | safe }}
+
+<ul>
+  {% for util in section.pages %}
+    <li>
+      <a href="{{ util.permalink }}">
+        {{ util.title }}
+      </a>:
+      {{ util.description }}
+    </li>
+  {% endfor %}
+</ul>
+{% endblock content %}

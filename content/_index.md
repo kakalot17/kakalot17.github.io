@@ -3,7 +3,7 @@ title = "Home"
 
 [extra]
 no_header = true
-scripts = ["home/statuscafe.js"]
+scripts = ["home/statuscafe.js", "home/clock.js"]
 +++
 
 
@@ -23,9 +23,9 @@ scripts = ["home/statuscafe.js"]
   Heyo!!
 </h1>
 
-Hey, i'm **Kakalot** and welcome to my little
-corner on the web! This is where you find my 
-stuff, or know about me.
+What's up, i'm **Kakalot** and welcome to my 
+little corner on the web! This is where you 
+find my stuff, or know about me.
 
 
 <a href="#about" class="button suggested">About -></a>
@@ -44,6 +44,8 @@ I'm **Kakalot** and i'm 9 years old. I like making
 stuff and games. I'm also $\textcolor{green}{brazillian}$.
 My actual name is 
 <span class="spoiler">Mateus Barbosa</span>.
+Currently in my area, it's <time id="clock">09:41</time>
+<small>(UTC-3)</small>.
 {% </masonry> %}
 
 {% <masonry fancy_list={true}> %}

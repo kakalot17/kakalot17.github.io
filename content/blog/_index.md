@@ -13,4 +13,5 @@ no_header = true
 +++
 
 # Blog
-My blog and thinking space.
+My blog and thinking space. <br/>
+<ins>Not really much a blog, i just write random stuff.</ins>

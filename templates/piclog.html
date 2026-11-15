@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>{{ page.title }}</h1>
+{{ page.description }}
+
+<div class="piclog-list">
+{% for image in page.extra.piclogs %}
+  <article class="piclog">
+    <time>posted {{ image.date | date(format="%Y, %B %d") }}</time>
+    <main>
+      {{ image.description }}
+      <img src="{{ get_url(path=page.path ~ image.src) }}" alt="{{ image.alt }}"/>
+    </main>
+  </article>
+{% endfor %}
+</div>
+  
+{% endblock content %}
