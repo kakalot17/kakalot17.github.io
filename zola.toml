@@ -38,11 +38,13 @@ links = [
     { name = "Todo", url = "todo/", icon = "list-checks" }
   ]},
   { name = "About site", category = [
-    { name = "Changelogs", url = "changelog", icon = "scroll" }
+    { name = "Changelogs", url = "changelog", icon = "scroll" },
+    { name = "Tools Used", url = "toolsused/", icon = "wrench" }
   ]},
   { name = "Miscellaneous", category = [
     { name = "Badges", url = "links/", icon = "seal-check" },
-    { name = "Chat", url = "chat/", icon = "chat" }
+    { name = "Chat", url = "chat/", icon = "chat" },
+    { name = "Piclog", url = "piclog", icon = "image" }
   ]}
 ]
 
