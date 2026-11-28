@@ -28,8 +28,12 @@ little corner on the web! This is where you
 find my stuff, or know about me.
 
 
-<a href="#about" class="button suggested">About -></a>
-<a href="blog/" class="button">Blog ↑</a>
+<a href="#about" class="button suggested">
+  About {{ <icon name="arrow-down"/> }}
+</a>
+<a href="blog/" class="button">
+  Blog {{ <icon name="arrow-right"/> }}
+</a>
 
 <br><br>
 
@@ -41,7 +45,7 @@ find my stuff, or know about me.
 
 {% <masonry> %}
 I'm **Kakalot** and i'm 9 years old. I like making
-stuff and games. I'm also $\textcolor{green}{brazillian}$.
+stuff and games. I'm also $\textcolor{lime}{brazillian}$.
 My actual name is 
 <span class="spoiler">Mateus Barbosa</span>.
 Currently in my area, it's <time id="clock">09:41</time>
@@ -128,8 +132,6 @@ This section originally used to be the `socials/` page.
 
 # QnA
 
-<div class="card">
-
 <details>
   <summary>What date of birth?</summary>
   {{ <icon name="calendar"/> }} April 2nd.
@@ -168,11 +170,11 @@ This section originally used to be the `socials/` page.
   It is $\textcolor{blue}{blue.}$
 </details>
 
-</div>
-
 <br/>
 
 <div class="end">End of page!!!!</div>
+
+<small>Hello dear visiter, if you came this far, make sure to [star this website](https://github.com/kakalot17/kakalot17.github.io).</small>
 
 <script>
   window.MathJax = {

@@ -2,24 +2,6 @@
 
 {% block content %}
   {{ page.content | safe }}
-  <script src="https://iframe.chat/scripts/main.min.js"></script>
-
-  <iframe 
-    src="https://iframe.chat/embed?chat=14669522" 
-    id="chattable" height="500"
-  ></iframe>
-
-  <style>
-    #chattable {
-      height: 400px !important;
-      min-height: 0 !important;
-      max-height: 400px !important;
-    }
-  </style>
-
-  <script>
-  chattable.initialize({
-    theme: "Professional"
-  });
-  </script>
+  <script src="https://u.widget.st/ar.js"></script>
+  <ws-widget type="chat" iid="29033"></ws-widget>
 {% endblock content %}

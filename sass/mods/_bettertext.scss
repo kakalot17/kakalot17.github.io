@@ -1,0 +1,29 @@
+@font-face {
+  font-family: "DM Sans";
+  src: url("fonts/DMSans[opsz,wght].ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Bore";
+  src: url("fonts/Bore-Regular.woff2") format('woff2');
+}
+
+
+body {
+  font-family: "DM Sans", sans-serif;
+
+  tt,
+  code,
+  pre,
+  samp,
+  kbd {
+    font-family: "JetBrains Mono", monospace;
+  }
+
+  h1,
+  h2 {
+    font-family: Bore, sans-serif;
+    font-weight: 900;
+    letter-spacing: 0.05rem;
+  }
+}

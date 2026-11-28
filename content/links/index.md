@@ -35,7 +35,6 @@ Some link to something, some don't.
 # Hotlink my button!
 Yes, i drew it (of course)
 
-
 [![kakalot](/mybadge.png#pixels#has-alpha)](https://kakalot17.github.io)
 
 ## How to put it

@@ -25,7 +25,7 @@ highlighting = {
 
 # ===== Custom Variables =====
 [extra]
-accent_color = "hsl(29.2, 100%, 50%)"
+accent_color = "hsl(211, 54%, 71%)"
 source_url = "https://github.com/kakalot17/kakalot17.github.io"
 styles = ["index.css"]
 
